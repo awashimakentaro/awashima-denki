@@ -622,15 +622,13 @@ h3 {
   display: grid;
   grid-template-columns: 0.7fr 1.3fr;
   gap: 28px;
-  max-width: none;
-  padding-inline: max(clamp(18px, 6vw, 80px), calc((100vw - 1180px) / 2 + 28px));
-  background: #0d385b;
-  color: var(--white);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .infoBand .eyebrow,
 .infoBand p {
-  color: #d9edf6;
+  color: var(--muted);
 }
 
 .infoBand h2 {
@@ -671,6 +669,16 @@ h3 {
   grid-template-columns: 0.8fr 1.2fr;
   gap: clamp(26px, 5vw, 60px);
   align-items: start;
+  max-width: none;
+  padding-inline: max(clamp(18px, 6vw, 80px), calc((100vw - 1180px) / 2 + 28px));
+  background: #0d385b;
+  color: var(--white);
+}
+
+.contactSection .eyebrow,
+.contactSection .contactCopy p,
+.contactSection address {
+  color: #d9edf6;
 }
 
 .contactMethods {
@@ -681,12 +689,11 @@ h3 {
 
 .contactMethods a {
   justify-content: flex-start;
-  color: var(--blue-deep);
+  color: var(--white);
   font-weight: 900;
 }
 
 address {
-  color: var(--muted);
   font-style: normal;
   line-height: 1.8;
 }
